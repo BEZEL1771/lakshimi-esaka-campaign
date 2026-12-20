@@ -146,7 +146,9 @@ section.pale{background:var(--green-pale)}
 /* menu */
 .menus{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .menu{background:#fff;border:1px solid var(--line)}
-.menu img{width:100%;height:220px;object-fit:cover}
+.menu img{width:100%;height:240px;object-fit:cover;object-position:center}
+.menu img.cp-kaatsu{object-position:center 16%}
+.menu img.cp-pilates{object-position:center 26%}
 .menu .in{padding:24px 24px 28px}
 .menu .cat{font-family:"Cormorant Garamond",serif;font-size:12px;letter-spacing:.24em;color:var(--gold);margin:0 0 6px}
 .menu h3{font-family:"Noto Serif JP",serif;font-size:20px;margin:0 0 14px;font-weight:600}
@@ -250,7 +252,7 @@ footer p{margin:2px 0}
   .trust li small{font-size:11px;margin-top:4px}
   .sec-head h2{font-size:20px}
   .menus{grid-template-columns:1fr;gap:18px}
-  .menu img{height:200px}
+  .menu img{height:230px}
   .gal{grid-template-columns:1fr 1fr;gap:8px}
   .gal img{height:130px}
   .gal figcaption{font-size:11.5px}
@@ -268,8 +270,7 @@ footer p{margin:2px 0}
   .info td{font-size:14px}
   .sitehead .tel b{font-size:16px}
 }
-:root{--ink:#4d4139;--ink-sub:#8c8074;--bg:#fffdf9;--bg-alt:#f8f4ed;
---beige:#c0ab92;--gold:#c0ab92;--line:#e7ddcf;--green:#b5701f;--green-pale:#fbf3e8;}
+:root{--ink:#4d4139;--ink-sub:#8c8074;--bg:#fffdf9;--bg-alt:#f8f4ed;--beige:#c0ab92;--gold:#c0ab92;--line:#e7ddcf;--green:#b5701f;--green-pale:#fbf3e8;}
 .vlabel{position:fixed;left:0;top:0;z-index:99;background:rgba(0,0,0,.72);color:#fff;font-size:11px;padding:5px 9px;letter-spacing:.08em}</style>
 </head>
 <body>
@@ -427,7 +428,7 @@ footer p{margin:2px 0}
     </div>
     <div class="menus">
       <div class="menu">
-        <img loading="lazy" decoding="async" src="../images/new_pilates.jpg" alt="江坂店のマシンピラティス">
+        <img loading="lazy" decoding="async" class="cp-pilates" src="../images/new_pilates.jpg" alt="江坂店のマシンピラティス">
         <div class="in">
           <p class="cat">PILATES</p>
           <h3>マシンピラティス</h3>
@@ -435,7 +436,7 @@ footer p{margin:2px 0}
         </div>
       </div>
       <div class="menu">
-        <img loading="lazy" decoding="async" src="../images/new_kaatsu.jpg" alt="江坂店のトレーニングスペース">
+        <img loading="lazy" decoding="async" class="cp-kaatsu" src="../images/new_kaatsu.jpg" alt="江坂店の加圧トレーニングの様子">
         <div class="in">
           <p class="cat">KAATSU TRAINING</p>
           <h3>加圧トレーニング</h3>
